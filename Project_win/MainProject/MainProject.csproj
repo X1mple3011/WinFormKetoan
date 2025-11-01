@@ -1,0 +1,424 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{4E6EEBE8-5909-4079-8115-163F5780DD70}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>KETOANDOANHTHU</RootNamespace>
+    <AssemblyName>KETOANDOANHTHU</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Office.Interop.Excel.15.0.4795.1000\lib\net20\Microsoft.Office.Interop.Excel.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.1\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BLL\BLL_BANGGIA.cs" />
+    <Compile Include="BLL\BLL_HANGTON.cs" />
+    <Compile Include="BLL\BLL_HANGXE.cs" />
+    <Compile Include="BLL\BLL_HOADONNHAP.cs" />
+    <Compile Include="BLL\BLL_HOADONXUAT.cs" />
+    <Compile Include="BLL\BLL_KHACHHANG.cs" />
+    <Compile Include="BLL\BLL_NHACC.cs" />
+    <Compile Include="BLL\BLL_SANPHAM.cs" />
+    <Compile Include="BLL\BLL_THONGKE.cs" />
+    <Compile Include="DAL\DAL.cs" />
+    <Compile Include="GUI\BaoCao\BaoCaoTongHopDoanhThu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\BaoCao\BaoCaoTongHopDoanhThu.Designer.cs">
+      <DependentUpon>BaoCaoTongHopDoanhThu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\BaoCao\BaoCaoGiamTruDoanhThu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\BaoCao\BaoCaoGiamTruDoanhThu.Designer.cs">
+      <DependentUpon>BaoCaoGiamTruDoanhThu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\BaoCao\BaoCaoDoanhThuTheoHangHoa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\BaoCao\BaoCaoDoanhThuTheoHangHoa.Designer.cs">
+      <DependentUpon>BaoCaoDoanhThuTheoHangHoa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\BaoCao\BaoCaoDoanhThuTheoKhachHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\BaoCao\BaoCaoDoanhThuTheoKhachHang.Designer.cs">
+      <DependentUpon>BaoCaoDoanhThuTheoKhachHang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\DanhMucTaiKhoanKeToan\DanhMucTaiKhoanKeToan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\DanhMucTaiKhoanKeToan\DanhMucTaiKhoanKeToan.Designer.cs">
+      <DependentUpon>DanhMucTaiKhoanKeToan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\DanhMucTaiKhoanKeToan\DanhMucTaiKhoanKeToanCreate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\DanhMucTaiKhoanKeToan\DanhMucTaiKhoanKeToanCreate.Designer.cs">
+      <DependentUpon>DanhMucTaiKhoanKeToanCreate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\DanhMucTaiKhoanKeToan\DanhMucTaiKhoanKeToanUpdate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\DanhMucTaiKhoanKeToan\DanhMucTaiKhoanKeToanUpdate.Designer.cs">
+      <DependentUpon>DanhMucTaiKhoanKeToanUpdate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\PhieuGiamGia\PhieuGiamGiaCreate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\PhieuGiamGia\PhieuGiamGiaCreate.Designer.cs">
+      <DependentUpon>PhieuGiamGiaCreate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\PhieuGiamGia\PhieuGiamGiaGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\PhieuGiamGia\PhieuGiamGiaGrid.Designer.cs">
+      <DependentUpon>PhieuGiamGiaGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\PhieuGiamGia\PhieuGiamGiaUpdate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\PhieuGiamGia\PhieuGiamGiaUpdate.Designer.cs">
+      <DependentUpon>PhieuGiamGiaUpdate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\HoaDonGTGT\HoaDonGTGTUpdate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\HoaDonGTGT\HoaDonGTGTUpdate.Designer.cs">
+      <DependentUpon>HoaDonGTGTUpdate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\HoaDonGTGT\HoaDonGTGTCreate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\HoaDonGTGT\HoaDonGTGTCreate.Designer.cs">
+      <DependentUpon>HoaDonGTGTCreate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\HoaDonGTGT\HoaDonGTGTGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\HoaDonGTGT\HoaDonGTGTGrid.Designer.cs">
+      <DependentUpon>HoaDonGTGTGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\HangHoa\HangHoaUpdate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\HangHoa\HangHoaUpdate.Designer.cs">
+      <DependentUpon>HangHoaUpdate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\HangHoa\HangHoaCreate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\HangHoa\HangHoaCreate.Designer.cs">
+      <DependentUpon>HangHoaCreate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\HangHoa\HangHoaGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\HangHoa\HangHoaGrid.Designer.cs">
+      <DependentUpon>HangHoaGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\KhachHang\KhachHangCreate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\KhachHang\KhachHangCreate.Designer.cs">
+      <DependentUpon>KhachHangCreate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\KhachHang\KhachHangGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\KhachHang\KhachHangGrid.Designer.cs">
+      <DependentUpon>KhachHangGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\KhachHang\KhachHangUpdate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\KhachHang\KhachHangUpdate.Designer.cs">
+      <DependentUpon>KhachHangUpdate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\NhaCungCap\NhaCungCapGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\NhaCungCap\NhaCungCapGrid.Designer.cs">
+      <DependentUpon>NhaCungCapGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\NhaCungCap\NhaCungCapCreate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\NhaCungCap\NhaCungCapCreate.Designer.cs">
+      <DependentUpon>NhaCungCapCreate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\NhaCungCap\NhaCungCapUpdate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\NhaCungCap\NhaCungCapUpdate.Designer.cs">
+      <DependentUpon>NhaCungCapUpdate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\DanhMucTaiKhoan\DanhMucTaiKhoan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\DanhMucTaiKhoan\DanhMucTaiKhoan.Designer.cs">
+      <DependentUpon>DanhMucTaiKhoan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\DanhMucTaiKhoan\DanhMucTaiKhoanBoxUpdate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\DanhMucTaiKhoan\DanhMucTaiKhoanBoxUpdate.Designer.cs">
+      <DependentUpon>DanhMucTaiKhoanBoxUpdate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\DanhMucTaiKhoan\DanhMucTaiKhoanBox.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\DanhMucTaiKhoan\DanhMucTaiKhoanBox.Designer.cs">
+      <DependentUpon>DanhMucTaiKhoanBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\Login.Designer.cs">
+      <DependentUpon>Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\MainScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\MainScreen.Designer.cs">
+      <DependentUpon>MainScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\SO_SACH\SOCHITIETTAIKHOAN.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\SO_SACH\SOCHITIETTAIKHOAN.Designer.cs">
+      <DependentUpon>SOCHITIETTAIKHOAN.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\SO_SACH\SOCAITAIKHOAN.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\SO_SACH\SOCAITAIKHOAN.Designer.cs">
+      <DependentUpon>SOCAITAIKHOAN.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\Maintenance.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\Maintenance.Designer.cs">
+      <DependentUpon>Maintenance.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\UserLoginInfor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\UserLoginInfor.Designer.cs">
+      <DependentUpon>UserLoginInfor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="GUI\BaoCao\BaoCaoTongHopDoanhThu.resx">
+      <DependentUpon>BaoCaoTongHopDoanhThu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\BaoCao\BaoCaoGiamTruDoanhThu.resx">
+      <DependentUpon>BaoCaoGiamTruDoanhThu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\BaoCao\BaoCaoDoanhThuTheoHangHoa.resx">
+      <DependentUpon>BaoCaoDoanhThuTheoHangHoa.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\BaoCao\BaoCaoDoanhThuTheoKhachHang.resx">
+      <DependentUpon>BaoCaoDoanhThuTheoKhachHang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\DanhMucTaiKhoanKeToan\DanhMucTaiKhoanKeToan.resx">
+      <DependentUpon>DanhMucTaiKhoanKeToan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\DanhMucTaiKhoanKeToan\DanhMucTaiKhoanKeToanCreate.resx">
+      <DependentUpon>DanhMucTaiKhoanKeToanCreate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\DanhMucTaiKhoanKeToan\DanhMucTaiKhoanKeToanUpdate.resx">
+      <DependentUpon>DanhMucTaiKhoanKeToanUpdate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\PhieuGiamGia\PhieuGiamGiaCreate.resx">
+      <DependentUpon>PhieuGiamGiaCreate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\PhieuGiamGia\PhieuGiamGiaGrid.resx">
+      <DependentUpon>PhieuGiamGiaGrid.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\PhieuGiamGia\PhieuGiamGiaUpdate.resx">
+      <DependentUpon>PhieuGiamGiaUpdate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\HoaDonGTGT\HoaDonGTGTUpdate.resx">
+      <DependentUpon>HoaDonGTGTUpdate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\HoaDonGTGT\HoaDonGTGTCreate.resx">
+      <DependentUpon>HoaDonGTGTCreate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\HoaDonGTGT\HoaDonGTGTGrid.resx">
+      <DependentUpon>HoaDonGTGTGrid.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\HangHoa\HangHoaUpdate.resx">
+      <DependentUpon>HangHoaUpdate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\HangHoa\HangHoaCreate.resx">
+      <DependentUpon>HangHoaCreate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\HangHoa\HangHoaGrid.resx">
+      <DependentUpon>HangHoaGrid.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\KhachHang\KhachHangCreate.resx">
+      <DependentUpon>KhachHangCreate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\KhachHang\KhachHangGrid.resx">
+      <DependentUpon>KhachHangGrid.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\KhachHang\KhachHangUpdate.resx">
+      <DependentUpon>KhachHangUpdate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\NhaCungCap\NhaCungCapGrid.resx">
+      <DependentUpon>NhaCungCapGrid.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\NhaCungCap\NhaCungCapCreate.resx">
+      <DependentUpon>NhaCungCapCreate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\NhaCungCap\NhaCungCapUpdate.resx">
+      <DependentUpon>NhaCungCapUpdate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\DanhMucTaiKhoan\DanhMucTaiKhoan.resx">
+      <DependentUpon>DanhMucTaiKhoan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\DanhMucTaiKhoan\DanhMucTaiKhoanBoxUpdate.resx">
+      <DependentUpon>DanhMucTaiKhoanBoxUpdate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\DanhMucTaiKhoan\DanhMucTaiKhoanBox.resx">
+      <DependentUpon>DanhMucTaiKhoanBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\Login.resx">
+      <DependentUpon>Login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\MainScreen.resx">
+      <DependentUpon>MainScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\SO_SACH\SOCHITIETTAIKHOAN.resx">
+      <DependentUpon>SOCHITIETTAIKHOAN.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\SO_SACH\SOCAITAIKHOAN.resx">
+      <DependentUpon>SOCAITAIKHOAN.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\Maintenance.resx">
+      <DependentUpon>Maintenance.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\UserLoginInfor.resx">
+      <DependentUpon>UserLoginInfor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <None Include="SqlCommand\sql_query.json" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="assets\icons\icon-plus-70.png" />
+    <Content Include="assets\icons\icon-save-color-70.png" />
+    <Content Include="assets\icons\icon-edit-soft-fill-70.png" />
+    <Content Include="assets\icons\icon-remove-color-70.png" />
+    <Content Include="assets\icons\icon-close-ios-filled-70.png" />
+    <Content Include="assets\icons\icon-user-kiranshastry-gradient-70.png" />
+    <Content Include="assets\icons\icon-search-ios-70.png" />
+    <Content Include="assets\icons\icon-search-ios-filled-70.png" />
+    <Content Include="assets\icons\icon-refresh-soft-fill-70.png" />
+    <Content Include="assets\icons\icon-previous-material-outlined-70.png" />
+    <Content Include="assets\icons\icon-no-image-color-70.png" />
+    <Content Include="assets\icons\icon-image-color-70.png" />
+    <Content Include="assets\icons\icons-filter-kiranshastry-gradient-70.png" />
+    <Content Include="assets\icons\icon-filtering-flaticons-lineal-color-70.png" />
+    <Content Include="assets\icons\icon-maintenance-70.png" />
+    <Content Include="assets\images\background_login.jpg" />
+    <Content Include="assets\images\background_mainscreen.jpg" />
+    <Content Include="assets\images\background_mainscreen1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Core\Core.csproj">
+      <Project>{1559ABE1-BCD9-4B0F-89BE-1C637DDF262C}</Project>
+      <Name>Core</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Dapper.BLL\Dapper.BLL.csproj">
+      <Project>{CE980EE9-F104-448E-8698-8D6721B838DD}</Project>
+      <Name>Dapper.BLL</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Dapper.Factory\Dapper.Factory.csproj">
+      <Project>{7e9067d2-1ecd-4c29-9b0e-97de6285188e}</Project>
+      <Name>Dapper.Factory</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Dapper.IBLL\Dapper.IBLL.csproj">
+      <Project>{a57f9509-9d72-4826-b69b-e71e51bc141e}</Project>
+      <Name>Dapper.IBLL</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Dapper.IDAL\Dapper.IDAL.csproj">
+      <Project>{33f17117-1bc9-416f-bfed-70393c8dae54}</Project>
+      <Name>Dapper.IDAL</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Dapper.Model\Dapper.Model.csproj">
+      <Project>{DF4D28F8-8EC5-436A-8ABA-AB52875DFCB3}</Project>
+      <Name>Dapper.Model</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Dapper.SQLServerDAL\Dapper.SQLServerDAL.csproj">
+      <Project>{3651cb78-6f6e-4176-be83-b98ccc28c72d}</Project>
+      <Name>Dapper.SQLServerDAL</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

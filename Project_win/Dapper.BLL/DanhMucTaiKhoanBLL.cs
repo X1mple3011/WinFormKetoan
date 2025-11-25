@@ -7,9 +7,7 @@ using Dapper.Model;
 using Dapper.IDAL;
 using Dapper.Factory;
 
-/*
- * create by
- */
+
 
 namespace Dapper.BLL
 {

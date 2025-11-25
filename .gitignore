@@ -1,0 +1,18 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build
+bin/
+obj/
+
+# VS Cache
+**/*.vsidx
+**/*.cache
+**/*.db-shm
+**/*.db-wal
+
+# Debug
+Debug/
+Release/

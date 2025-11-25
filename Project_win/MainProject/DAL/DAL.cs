@@ -10,7 +10,7 @@ namespace KETOANDOANHTHU
     class DAL
     {
         SqlConnection connection;
-        string ketnoi = @"Data Source=SV-CAS-107;Initial Catalog=KETOANDOANHTHU;Integrated Security=True;Connect Timeout=30;Encrypt=False;TrustServerCertificate=False;ApplicationIntent=ReadWrite;MultiSubnetFailover=False";
+        string ketnoi = @"Data Source=DESKTOP-0NAF456\SQLEXPRESS;Initial Catalog=accounting;Integrated Security=True;Connect Timeout=30;Encrypt=False;TrustServerCertificate=False;ApplicationIntent=ReadWrite;MultiSubnetFailover=False";
         SqlCommand command;
         SqlDataAdapter adapter;
         DataTable dt;

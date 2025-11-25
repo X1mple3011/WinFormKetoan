@@ -5,9 +5,7 @@ using System.Data;
 using System.Linq;
 using System.Text;
 
-/*
- * create by 
- */
+
 
 namespace Dapper.IBLL
 {

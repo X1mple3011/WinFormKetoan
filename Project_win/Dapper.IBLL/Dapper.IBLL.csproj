@@ -51,8 +51,6 @@
     <Compile Include="INhaCungCapBLL.cs" />
     <Compile Include="IDanhMucTaiKhoanBLL.cs" />
     <Compile Include="IUserBLL.cs" />
-    <Compile Include="IBookBLL.cs" />
-    <Compile Include="IBookReviewBLL.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>

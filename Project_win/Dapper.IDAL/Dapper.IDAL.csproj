@@ -52,8 +52,6 @@
     <Compile Include="IBaseDAL.cs" />
     <Compile Include="IDanhMucTaiKhoanDAL.cs" />
     <Compile Include="IUserDAL.cs" />
-    <Compile Include="IBookDAL.cs" />
-    <Compile Include="IBookReviewDAL.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>

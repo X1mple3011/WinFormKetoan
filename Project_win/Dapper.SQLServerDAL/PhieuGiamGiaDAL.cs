@@ -15,9 +15,7 @@ using System.Diagnostics;
 using System.IO;
 using System.Data.SqlClient;
 
-/*
- * create by ndmanh
- */
+
 
 namespace Dapper.SQLServerDAL
 {

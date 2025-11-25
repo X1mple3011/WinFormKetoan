@@ -8,9 +8,7 @@ using System.Reflection;
 using MySql.Data.MySqlClient;
 using System.Data.SqlClient;
 
-/*
- * create by
- */
+
 
 namespace Dapper.Factory
 {

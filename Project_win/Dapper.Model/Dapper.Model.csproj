@@ -51,8 +51,6 @@
     <Compile Include="CoreModel.cs" />
     <Compile Include="DanhMucTaiKhoanKeToanModel.cs" />
     <Compile Include="DangNhap.cs" />
-    <Compile Include="Book.cs" />
-    <Compile Include="BookReview.cs" />
     <Compile Include="HoaDonGTGT.cs" />
     <Compile Include="HangHoa.cs" />
     <Compile Include="KhachHang.cs" />

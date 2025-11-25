@@ -6,9 +6,7 @@ using System.Linq;
 using System.Reflection;
 using System.Text;
 
-/*
- * create by
- */
+
 
 namespace Dapper.Factory
 {
@@ -21,33 +19,6 @@ namespace Dapper.Factory
 
         public DALFactory() { }
 
-        public static IBookDAL CreateBookDAL()
-        {
-            try
-            {
-                string className = path + ".BookDAL";
-                return (IBookDAL)Assembly.Load(path).CreateInstance(className);
-            }
-            catch (Exception ex)
-            {
-
-                throw;
-            }
-        }
-
-        public static IBookReviewDAL CreateBookReviewDAL()
-        {
-            try
-            {
-                string className = path + ".BookReviewDAL";
-                return (IBookReviewDAL)Assembly.Load(path).CreateInstance(className);
-            }
-            catch (Exception ex)
-            {
-
-                throw;
-            }
-        }
         public static IUserDAL CreateUserDAL()
         {
             try

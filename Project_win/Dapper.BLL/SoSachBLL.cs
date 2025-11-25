@@ -8,9 +8,7 @@ using Dapper.IDAL;
 using Dapper.Factory;
 using System.Data;
 
-/*
- * create by
- */
+
 
 namespace Dapper.BLL
 {
